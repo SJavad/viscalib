@@ -205,21 +205,6 @@ try {
 }
 ```
 
-## Publishing this to GitHub
-
-```bash
-cd viscalib
-git init
-git add .
-git commit -m "Initial commit: viscalib v1.0.0"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USER/viscalib.git
-git push -u origin main
-```
-
-Remember to replace `YOUR_GITHUB_USER` in this README and in
-`CMakeLists.txt`'s `HOMEPAGE_URL` with your actual GitHub username or org.
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
