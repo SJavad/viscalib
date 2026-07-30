@@ -1,0 +1,5 @@
+add_executable(viscalib_serial_example serial_example.cpp)
+target_link_libraries(viscalib_serial_example PRIVATE viscalib::viscalib)
+
+add_executable(viscalib_ip_example ip_example.cpp)
+target_link_libraries(viscalib_ip_example PRIVATE viscalib::viscalib)

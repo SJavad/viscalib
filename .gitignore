@@ -1,0 +1,17 @@
+build/
+build-*/
+out/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.so
+*.so.*
+*.dylib
+*.pdb
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
