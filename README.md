@@ -69,7 +69,7 @@ something doesn't match your model's behavior.
 ```bash
 sudo apt install cmake libboost-dev libboost-system-dev
 
-git clone https://github.com/YOUR_GITHUB_USER/viscalib.git
+git clone https://github.com/SJavad/viscalib.git
 cd viscalib
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
