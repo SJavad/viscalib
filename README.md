@@ -49,13 +49,6 @@ model/firmware version). VISCA-over-IP framing in particular has minor
 variations between vendors (Sony, Avonic, BirdDog, PTZOptics, AVer, etc.) —
 if a camera doesn't respond, that's the first thing worth double-checking.
 
-This code hasn't been tested against physical hardware in the environment
-that generated it (no camera, and no network access to pull Boost/CMake).
-It's a solid, carefully-written starting point built on well-established
-VISCA/VISCA-over-IP documentation, but budget time for a first-run smoke
-test against your actual camera and open an issue (or just fix it) if
-something doesn't match your model's behavior.
-
 ## Requirements
 
 - CMake ≥ 3.16
