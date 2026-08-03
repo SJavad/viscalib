@@ -87,7 +87,7 @@ Easiest via [vcpkg](https://github.com/microsoft/vcpkg) for Boost:
 ```powershell
 vcpkg install boost-asio boost-system
 
-git clone https://github.com/YOUR_GITHUB_USER/viscalib.git
+git clone https://github.com/SJavad/viscalib.git
 cd viscalib
 cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=C:\path\to\vcpkg\scripts\buildsystems\vcpkg.cmake
 cmake --build build --config Release
